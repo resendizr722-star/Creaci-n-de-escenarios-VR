@@ -1,0 +1,185 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo 3D VR - Three.js</title>
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="#">
+                Modelo 3D VR
+            </a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            Three.js
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            VR
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- TITULO -->
+    <section class="titulo-modelo text-center text-white py-4">
+
+        <div class="container">
+
+            <h1 class="fw-bold">
+                Exploración de Modelo 3D en Three.js
+            </h1>
+
+            <p class="mt-2">
+                Recorre el escenario en primera persona utilizando controles FPS.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTENEDOR 3D -->
+    <main>
+
+        <div id="scene-container"></div>
+
+    </main>
+
+
+    <!-- INFORMACION -->
+    <section id="info">
+
+        <div class="container">
+
+            <h2 class="mb-3">
+                Controles del recorrido
+            </h2>
+
+            <p>
+                Haz clic dentro del modelo para activar el movimiento.
+            </p>
+
+            <ul>
+
+                <li>
+                    <strong>W</strong> → Avanzar
+                </li>
+
+                <li>
+                    <strong>S</strong> → Retroceder
+                </li>
+
+                <li>
+                    <strong>A</strong> → Moverse a la izquierda
+                </li>
+
+                <li>
+                    <strong>D</strong> → Moverse a la derecha
+                </li>
+
+                <li>
+                    <strong>SHIFT</strong> → Correr
+                </li>
+
+                <li>
+                    <strong>MOUSE</strong> → Mirar alrededor
+                </li>
+
+                <li>
+                    <strong>ESC</strong> → Liberar cursor
+                </li>
+
+            </ul>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center py-4">
+
+        <div class="container">
+
+            <h5>
+                Desarrollado por: Roman Resendiz 💻
+            </h5>
+
+            <p class="mb-1">
+                Carrera: Ingeniería en Sistemas Computacionales
+            </p>
+
+            <p class="mb-1">
+                Maestro: Pinedo Fernandez Victor Manuel
+            </p>
+
+            <p class="mb-0">
+                Materia: Graficación
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <!-- IMPORT MAP PARA THREE.JS -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/"
+        }
+    }
+    </script>
+
+
+    <!-- MAIN JS -->
+    <script type="module" src="assets/js/main.js"></script>
+
+</body>
+</html>
